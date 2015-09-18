@@ -1,0 +1,1 @@
+Doesn't std::shared_ptr already allocate the target and the reference-counting block together in one allocation, when created using std::make_shared?
